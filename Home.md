@@ -1,4 +1,10 @@
 Welcome to the network-hunting-resources wiki!
 
-Tere2
 
+
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
